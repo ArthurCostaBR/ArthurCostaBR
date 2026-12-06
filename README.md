@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Arthur Costa
 
-<!--
-**ArthurCostaBR/ArthurCostaBR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer · Python · Django · PostgreSQL ·  MongoDB**
 
-Here are some ideas to get you started:
+I'm a Software from Brazil graduate in Software Engineering (University of Vassouras, 2026) who builds web applications end to end.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Open to remote junior full-stack or backend roles
+- 🧩 I enjoy turning real-world problems into clear, well-tested systems
+- 📚 Currently learning: CI/CD, cloud (AWS) and React
+- 🌎 English: C1 (EF SET)
+
+## Tech
+
+**Backend:** Python, Django, Django REST Framework, REST APIs
+**Databases:** PostgreSQL, MongoDB, SQL
+**Frontend:** JavaScript, HTML, CSS
+**Tools:** Docker, Git, GitHub, Pytest, Render
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/arthurcostabr/) · arthurdacosta.br@gmail.com
