@@ -1,8 +1,6 @@
 # Hi, I'm Arthur Costa
 
-**Software Developer · Python · Django · PostgreSQL ·  MongoDB**
-
-I'm a Software from Brazil graduate in Software Engineering (University of Vassouras, 2026) who builds web applications end to end.
+I'm a software developer from Brazil with a degree in Software Engineering (University of Vassouras, 2026), building web applications end to end.
 
 - 🎯 Open to remote junior full-stack or backend roles
 - 🧩 I enjoy turning real-world problems into clear, well-tested systems
@@ -11,10 +9,10 @@ I'm a Software from Brazil graduate in Software Engineering (University of Vasso
 
 ## Tech
 
-**Backend:** Python, Django, Django REST Framework, REST APIs
-**Databases:** PostgreSQL, MongoDB, SQL
-**Frontend:** JavaScript, HTML, CSS
-**Tools:** Docker, Git, GitHub, Pytest, Render
+- **Backend:** Python, Django, Django REST Framework, REST APIs
+- **Databases:** PostgreSQL, MongoDB, SQL
+- **Frontend:** JavaScript, HTML, CSS
+- **Tools:** Docker, Git, GitHub, Pytest, Render
 
 ## Contact
 
